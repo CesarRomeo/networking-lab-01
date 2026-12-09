@@ -50,6 +50,24 @@ network protocol analysis.
 The network consists of a PC, two switches,
 a gateway router and an external web server.
 
+## IP Addressing Table
+
+| Device | Interface | IPv4 Address | Subnet Mask | Default Gateway |
+|---|---|---|---|---|
+| My_PC | Fa0 | 192.168.1.10 | /16 | 192.168.255.254 |
+| My_Switch | VLAN 1 | 192.168.1.99 | /16 | 192.168.255.254 |
+| Gateway | Gi0/0 | 192.168.255.254 | /16 | N/A |
+| Gateway | Gi0/1 | 209.165.200.226 | /29 | N/A |
+| Web_Server | Fa0 | 209.165.200.225 | /29 | 209.165.200.226 |
+
+### Network Segmentation
+
+- Local network: `192.168.0.0/16`
+- Simulated external network: `209.165.200.224/29`
+
+The Central_Switch operates as a Layer 2 device
+without a configured management IP address.
+
 ## Implementation
 
 Documentation in progress.
