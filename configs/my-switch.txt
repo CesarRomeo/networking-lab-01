@@ -55,7 +55,7 @@ line vty 5 15
 
 ! Security Banner
 
-banner motd ^CUnauthorized acess is prohibited!^C
+banner motd ^CUnauthorized acess is prohibited!
 
 end
 
