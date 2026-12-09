@@ -45,6 +45,8 @@ network protocol analysis.
 
 ## Network Topology
 
+![Network Topology](diagrams/topology.png)
+
 The network consists of a PC, two switches,
 a gateway router and an external web server.
 
